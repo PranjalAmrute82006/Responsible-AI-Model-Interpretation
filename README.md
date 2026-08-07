@@ -112,18 +112,20 @@ pip install pandas numpy scikit-learn matplotlib seaborn shap jupyter
 
 ## Project Structure
 
-AI-Model-Interpretation-Project/
+Responsible-AI-Model-Interpretation/
 │
-├── diabetes.csv
+├── results/
+│   ├── accuracy.txt
+│   ├── age_group_diabetes_rate.csv
+│   ├── age_group_diabetes_rate.png
+│   ├── classification_report.txt
+│   ├── confusion_matrix.png
+│   ├── feature_importance.csv
+│   ├── feature_importance.png
+│   ├── shap_summary.png
+│   └── shap_waterfall.png
+│
 ├── Responsible_AI_Interpretation.ipynb
+├── diabetes.csv
 ├── README.md
-└── results/
-    ├── accuracy.txt
-    ├── classification_report.txt
-    ├── confusion_matrix.png
-    ├── feature_importance.png
-    ├── feature_importance.csv
-    ├── shap_summary.png
-    ├── shap_waterfall.png
-    ├── age_group_diabetes_rate.csv
-    └── age_group_diabetes_rate.png
+└── requirements.txt
